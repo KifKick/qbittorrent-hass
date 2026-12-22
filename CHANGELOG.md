@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.8] - 2026-12-22
+
+### Fixed
+
+- **"Unsupported qBittorrent version" repair warning on qBittorrent 5.3.1.** The bundled `qbittorrent-api` library (2026.10.1) only recognized qBittorrent up to v5.3.0. Bumped it to 2026.11.0, which supports v5.3.1 (Web API 2.16.2).
+
 ## [0.2.7] - 2026-11-13
 
 ### Fixed
